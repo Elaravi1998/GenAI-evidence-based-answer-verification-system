@@ -1,0 +1,1 @@
+# Core demo uses Python standard library only.\njupyter>=1.0.0\nnotebook>=7.0.0\nnbformat>=5.9.0\n
